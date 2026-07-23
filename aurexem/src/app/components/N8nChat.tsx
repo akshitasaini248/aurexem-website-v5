@@ -18,7 +18,7 @@ export default function N8nChat() {
       const win = window as any;
       if (win.createChat) {
         win.createChat({
-          webhookUrl: 'https://aurexem.app.n8n.cloud/webhook/c357cda0-aa5a-4d73-a385-0c414f3b5f93/chat'
+          webhookUrl: 'https://aurexem.app.n8n.cloud/webhook/df634c95-b0cb-4b38-aea9-feb3c397fce3/chat'
         });
       }
     };
