@@ -7,17 +7,17 @@ import {
   RefreshCw, Wrench, Smartphone, UploadCloud, BarChart3, ArrowRight,
 } from 'lucide-react';
 
-export const services = [
-  { icon: Building2, title: 'Business Website', desc: 'Professional websites that establish credibility and generate leads for your business.' },
-  { icon: Radio, title: 'Landing Pages', desc: 'High-converting landing pages optimized to turn visitors into paying customers.' },
-  { icon: Layers, title: 'React Development', desc: 'Dynamic, interactive React applications with modern component architecture.' },
-  { icon: Rocket, title: 'Next.js Development', desc: 'SEO-optimized, server-side rendered Next.js apps with blazing performance.' },
-  { icon: User, title: 'Portfolio Websites', desc: 'Stunning portfolio sites that showcase your work and win you more clients.' },
-  { icon: RefreshCw, title: 'Website Redesign', desc: 'Transform your outdated site into a modern, conversion-focused experience.' },
-  { icon: Wrench, title: 'Maintenance', desc: 'Ongoing support, updates, and monitoring to keep your site running perfectly.' },
-  { icon: Smartphone, title: 'Responsive Design', desc: 'Pixel-perfect layouts that look stunning on every device and screen size.' },
-  { icon: UploadCloud, title: 'API Integration', desc: 'Connect your site to payment gateways, CRMs, and third-party services.' },
-  { icon: BarChart3, title: 'Performance Optimization', desc: 'Speed audits and fixes to score 95+ on PageSpeed and rank higher on Google.' },
+ export const services = [
+  { slug: 'business-website', icon: Building2, title: 'Business Website', desc: 'Professional websites that establish credibility and generate leads for your business.' },
+  { slug: 'landing-pages', icon: Radio, title: 'Landing Pages', desc: 'High-converting landing pages optimized to turn visitors into paying customers.' },
+  { slug: 'react-development', icon: Layers, title: 'React Development', desc: 'Dynamic, interactive React applications with modern component architecture.' },
+  { slug: 'nextjs-development', icon: Rocket, title: 'Next.js Development', desc: 'SEO-optimized, server-side rendered Next.js apps with blazing performance.' },
+  { slug: 'portfolio-websites', icon: User, title: 'Portfolio Websites', desc: 'Stunning portfolio sites that showcase your work and win you clients.' },
+  { slug: 'website-redesign', icon: RefreshCw, title: 'Website Redesign', desc: 'Transform your outdated site into a modern, conversion-focused experience.' },
+  { slug: 'maintenance', icon: Wrench, title: 'Maintenance', desc: 'Ongoing support, updates, and monitoring to keep your site running smoothly.' },
+  { slug: 'responsive-design', icon: Smartphone, title: 'Responsive Design', desc: 'Pixel-perfect layouts that look stunning on every device.' },
+  { slug: 'api-integration', icon: UploadCloud, title: 'API Integration', desc: 'Connect your site to payment gateways, CRMs, and third-party services.' },
+  { slug: 'performance-optimization', icon: BarChart3, title: 'Performance Optimization', desc: 'Speed audits and fixes to score 95+ on PageSpeed Insights.' },
 ];
 
 export default function ServicesOverview() {
@@ -49,8 +49,8 @@ export default function ServicesOverview() {
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {services.map((s, i) => (
+          <Link href={`/services/${s.slug}`}>
             <motion.div
-              key={s.title}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -63,6 +63,7 @@ export default function ServicesOverview() {
               <h3 className="text-base font-medium text-light-text mb-2">{s.title}</h3>
               <p className="text-sm text-light-muted leading-relaxed">{s.desc}</p>
             </motion.div>
+            </Link>
           ))}
         </div>
       </div>
