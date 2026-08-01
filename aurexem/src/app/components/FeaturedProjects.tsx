@@ -1,7 +1,6 @@
 'use client';
-
 import { motion } from 'framer-motion';
-import { ExternalLink, Github } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 
 const projects = [
   {
@@ -79,7 +78,7 @@ export default function FeaturedProjects() {
                   ))}
                 </div>
                 <div className="flex gap-5 pt-5 border-t border-light-border">
-                  <a
+                   <a
                     href={p.live}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -87,13 +86,13 @@ export default function FeaturedProjects() {
                   >
                     Live Preview <ExternalLink size={13} />
                   </a>
-                  <a
-                    href="https://github.com/aurexem"
+                   <a
+                    href={p.live}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm font-medium text-light-muted hover:text-light-text"
+                    className="inline-flex items-center gap-1.5 text-sm font-medium text-light-muted hover:text-accent-blue"
                   >
-                    <Github size={13} /> GitHub
+                    <ExternalLink size={13} /> Vercel
                   </a>
                 </div>
               </div>

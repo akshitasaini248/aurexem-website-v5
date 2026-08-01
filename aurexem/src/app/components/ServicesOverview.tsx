@@ -7,17 +7,57 @@ import {
   RefreshCw, Wrench, Smartphone, UploadCloud, BarChart3, ArrowRight,
 } from 'lucide-react';
 
- export const services = [
-  { slug: 'business-website', icon: Building2, title: 'Business Website', desc: 'Professional websites that establish credibility and generate leads for your business.' },
-  { slug: 'landing-pages', icon: Radio, title: 'Landing Pages', desc: 'High-converting landing pages optimized to turn visitors into paying customers.' },
-  { slug: 'react-development', icon: Layers, title: 'React Development', desc: 'Dynamic, interactive React applications with modern component architecture.' },
-  { slug: 'nextjs-development', icon: Rocket, title: 'Next.js Development', desc: 'SEO-optimized, server-side rendered Next.js apps with blazing performance.' },
-  { slug: 'portfolio-websites', icon: User, title: 'Portfolio Websites', desc: 'Stunning portfolio sites that showcase your work and win you clients.' },
-  { slug: 'website-redesign', icon: RefreshCw, title: 'Website Redesign', desc: 'Transform your outdated site into a modern, conversion-focused experience.' },
-  { slug: 'maintenance', icon: Wrench, title: 'Maintenance', desc: 'Ongoing support, updates, and monitoring to keep your site running smoothly.' },
-  { slug: 'responsive-design', icon: Smartphone, title: 'Responsive Design', desc: 'Pixel-perfect layouts that look stunning on every device.' },
-  { slug: 'api-integration', icon: UploadCloud, title: 'API Integration', desc: 'Connect your site to payment gateways, CRMs, and third-party services.' },
-  { slug: 'performance-optimization', icon: BarChart3, title: 'Performance Optimization', desc: 'Speed audits and fixes to score 95+ on PageSpeed Insights.' },
+export const services = [
+  { 
+    slug: 'business-website', icon: Building2, title: 'Business Website', 
+    desc: 'Professional websites that establish credibility and generate leads for your business.',
+    features: ['Custom design tailored to your brand', 'Mobile-responsive across all devices', 'Contact forms & lead capture', 'SEO-friendly structure', 'Fast loading speeds']
+  },
+  { 
+    slug: 'landing-pages', icon: Radio, title: 'Landing Pages', 
+    desc: 'High-converting landing pages optimized to turn visitors into paying customers.',
+    features: ['Conversion-focused layout', 'A/B testing ready', 'Clear call-to-action design', 'Analytics integration', 'Quick turnaround time']
+  },
+  { 
+    slug: 'react-development', icon: Layers, title: 'React Development', 
+    desc: 'Dynamic, interactive React applications with modern component architecture.',
+    features: ['Reusable component design', 'State management setup', 'Clean, maintainable code', 'Modern React best practices', 'Performance optimized']
+  },
+  { 
+    slug: 'nextjs-development', icon: Rocket, title: 'Next.js Development', 
+    desc: 'SEO-optimized, server-side rendered Next.js apps with blazing performance.',
+    features: ['Server-side rendering', 'Built-in SEO optimization', 'Fast page loads', 'API routes included', 'Deployment-ready setup']
+  },
+  { 
+    slug: 'portfolio-websites', icon: User, title: 'Portfolio Websites', 
+    desc: 'Stunning portfolio sites that showcase your work and win you clients.',
+    features: ['Visually striking design', 'Project showcase gallery', 'Contact/hire-me section', 'Personal branding focus', 'Easy to update content']
+  },
+  { 
+    slug: 'website-redesign', icon: RefreshCw, title: 'Website Redesign', 
+    desc: 'Transform your outdated site into a modern, conversion-focused experience.',
+    features: ['Complete visual overhaul', 'Improved user experience', 'Modern design trends', 'Content migration handled', 'Performance improvements']
+  },
+  { 
+    slug: 'maintenance', icon: Wrench, title: 'Maintenance', 
+    desc: 'Ongoing support, updates, and monitoring to keep your site running smoothly.',
+    features: ['Regular security updates', 'Bug fixes & troubleshooting', 'Performance monitoring', 'Content updates', 'Priority support response']
+  },
+  { 
+    slug: 'responsive-design', icon: Smartphone, title: 'Responsive Design', 
+    desc: 'Pixel-perfect layouts that look stunning on every device.',
+    features: ['Mobile-first approach', 'Tablet & desktop optimization', 'Touch-friendly interfaces', 'Cross-browser testing', 'Consistent experience everywhere']
+  },
+  { 
+    slug: 'api-integration', icon: UploadCloud, title: 'API Integration', 
+    desc: 'Connect your site to payment gateways, CRMs, and third-party services.',
+    features: ['Payment gateway setup', 'CRM/database connections', 'Third-party API integration', 'Secure data handling', 'Custom webhook setup']
+  },
+  { 
+    slug: 'performance-optimization', icon: BarChart3, title: 'Performance Optimization', 
+    desc: 'Speed audits and fixes to score 95+ on PageSpeed Insights.',
+    features: ['Complete speed audit', 'Image & asset optimization', 'Code splitting & lazy loading', 'Caching strategy setup', 'Before/after performance report']
+  },
 ];
 
 export default function ServicesOverview() {
