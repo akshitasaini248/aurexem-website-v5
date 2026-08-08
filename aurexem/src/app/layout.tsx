@@ -4,6 +4,7 @@ import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import dynamic from 'next/dynamic';
+import AriaChat from '@/app/components/AriaChat';
 const N8nChat = dynamic(() => import('@/app/components/N8nChat'), { ssr: false });
 
 
@@ -70,7 +71,7 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
-        <N8nChat />
+        <AriaChat />
       </body>
     </html>
   );
