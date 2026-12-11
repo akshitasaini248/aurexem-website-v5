@@ -23,8 +23,8 @@ export default function TermsPage() {
         </p>
         <p>
           For questions about these terms, contact{' '}
-          <a href="mailto:akshita666saini@gmail.com." className="text-accent-blue hover:underline">
-            akshita666saini@gmail.com.
+          <a href="mailto:akshita666saini@gmail.com" className="text-accent-blue hover:underline">
+            akshita666saini@gmail.com
           </a>
           .
         </p>
