@@ -37,10 +37,10 @@ export default function Footer() {
             Get in touch
           </div>
           <a
-            href="mailto:hello@aurexem.com"
+            href="mailto:akshita666saini@gmail.com."
             className="flex items-center gap-2 text-sm text-white/70 hover:text-white transition-colors mb-4"
           >
-            <Mail size={16} /> hello@aurexem.com
+            <Mail size={16} /> akshita666saini@gmail.com.
           </a>
           <div className="flex items-center gap-3">
             <a
@@ -74,7 +74,7 @@ export default function Footer() {
           <div className="flex items-center gap-5">
             <Link href="/privacy" className="hover:text-white/70 transition-colors">Privacy</Link>
             <Link href="/terms" className="hover:text-white/70 transition-colors">Terms</Link>
-            <a href="mailto:hello@aurexem.com" className="hover:text-white/70 transition-colors">hello@aurexem.com</a>
+            <a href="mailto:akshita666saini@gmail.com." className="hover:text-white/70 transition-colors">akshita666saini@gmail.com.</a>
           </div>
         </div>
       </div>

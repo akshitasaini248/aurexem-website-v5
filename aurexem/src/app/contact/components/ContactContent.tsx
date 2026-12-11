@@ -87,7 +87,7 @@ export default function ContactContent() {
           className="space-y-4"
         >
           <a
-            href="mailto:hello@aurexem.com"
+            href="mailto:akshita666saini@gmail.com."
             className="flex items-center gap-4 rounded-2xl border border-base-border bg-base-card p-6 hover:border-white/20 transition-colors"
           >
             <div className="w-11 h-11 rounded-xl bg-gradient-brand flex items-center justify-center shrink-0">
@@ -95,7 +95,7 @@ export default function ContactContent() {
             </div>
             <div>
               <p className="text-sm font-medium">Email</p>
-              <p className="text-sm text-white/50">hello@aurexem.com</p>
+              <p className="text-sm text-white/50">akshita666saini@gmail.com.</p>
             </div>
           </a>
 
